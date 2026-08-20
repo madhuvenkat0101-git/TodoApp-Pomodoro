@@ -96,7 +96,6 @@ return (
 
     <div className="app-container">
 
-      {/* HEADER */}
       <header className="app-header">
         <h1>🍅 FocusFlow</h1>
         <p>
@@ -106,8 +105,6 @@ return (
 
 
       <div className="dashboard">
-
-        {/* ================= TODO CARD ================= */}
 
         <section className="card">
 
@@ -213,9 +210,6 @@ return (
           )}
 
         </section>
-
-
-        {/* ================= POMODORO CARD ================= */}
 
         <section className="card pomodoro-card">
 

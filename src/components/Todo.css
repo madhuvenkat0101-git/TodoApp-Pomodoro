@@ -1,0 +1,352 @@
+/* =========================
+   MAIN PAGE
+========================= */
+
+.todo-app {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  font-family: Arial, sans-serif;
+  color: #1e293b;
+}
+
+.app-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.app-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 38px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.app-header p {
+  margin-top: 10px;
+  color: #64748b;
+  font-size: 16px;
+}
+
+
+/* =========================
+   MAIN GRID
+========================= */
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 25px;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+  border: 1px solid #e2e8f0;
+}
+
+.card-title {
+  margin: 0 0 20px;
+  font-size: 22px;
+}
+
+
+/* =========================
+   TODO INPUT
+========================= */
+
+.todo-input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 13px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.todo-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.add-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 0 20px;
+  background: #6366f1;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  background: #4f46e5;
+  transform: translateY(-1px);
+}
+
+
+/* =========================
+   TODO LIST
+========================= */
+
+.todo-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  transition: 0.2s;
+}
+
+.todo-item:hover {
+  border-color: #c7d2fe;
+  transform: translateY(-1px);
+}
+
+.todo-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.todo-text {
+  font-size: 15px;
+  word-break: break-word;
+}
+
+.todo-text.completed {
+  color: #94a3b8;
+  text-decoration: line-through;
+}
+
+
+/* =========================
+   TODO ACTION BUTTONS
+========================= */
+
+.todo-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 7px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.edit-btn {
+  background: #e0e7ff;
+  color: #4338ca;
+}
+
+.edit-btn:hover {
+  background: #c7d2fe;
+}
+
+.delete-btn {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.delete-btn:hover {
+  background: #fecaca;
+}
+
+
+/* =========================
+   POMODORO
+========================= */
+
+.pomodoro-card {
+  text-align: center;
+}
+
+.pomodoro-description {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+/* =========================
+   TIMER CIRCLE
+========================= */
+
+.timer-circle {
+  width: 250px;
+  height: 250px;
+  margin: 25px auto;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: #fff1f2;
+
+  border: 10px solid #fecdd3;
+
+  box-shadow:
+    0 10px 30px rgba(244, 63, 94, 0.12),
+    inset 0 0 30px rgba(244, 63, 94, 0.05);
+}
+
+.timer-label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #e11d48;
+  font-weight: 700;
+}
+
+.timer-time {
+  font-size: 52px;
+  font-weight: 700;
+  color: #881337;
+  margin-top: 5px;
+}
+
+
+/* =========================
+   TIMER BUTTONS
+========================= */
+
+.timer-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.timer-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 11px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.start-btn {
+  background: #e11d48;
+  color: white;
+}
+
+.start-btn:hover {
+  background: #be123c;
+  transform: translateY(-1px);
+}
+
+.reset-btn {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.reset-btn:hover {
+  background: #e2e8f0;
+}
+
+
+/* =========================
+   STATUS
+========================= */
+
+.timer-status {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .app-header h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 500px) {
+  .todo-app {
+    padding: 25px 12px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .todo-input-area {
+    flex-direction: column;
+  }
+
+  .add-btn {
+    height: 45px;
+  }
+
+  .todo-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .todo-actions {
+    width: 100%;
+  }
+
+  .timer-circle {
+    width: 210px;
+    height: 210px;
+  }
+
+  .timer-time {
+    font-size: 42px;
+  }
+}
